@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  max-width: 100%;
+  
+
+}
+
+.login-page {
+ 
+  display: flex;
+  align-items:center;
+  flex-direction: column;
+  
+  padding: 40px;
+  
+}
+
+.login-page-1{
+    position: absolute;
+    top: 30%;
+    right: -10px;
+
+}
+
+/* Left section */
+.logo-section img{
+ 
+  min-width: 400px;
+ width: 100%;
+  
+
+ 
+ 
+}
+.logo_1{
+    
+
+    height: 100px;
+}
+
+.imgcenter{
+    opacity: 0.6;
+    margin-top: 25%;
+   
+}
+
+.imgcenter img{
+    min-width: 400px;
+    height: auto;
+}
+.college-logo {
+  width: 140px;
+  margin-bottom: 10px;
+}
+
+.logo-section h2 {
+  color: #0a2d5e;
+  font-weight: bold;
+}
+
+.logo-section p {
+  color: #c62828;
+  font-weight: bold;
+}
+
+.logo-section span {
+  font-size: 14px;
+}
+
+/* Login Box */
+.login-box {
+  width: 420px;
+  background: #ffffffcc;
+  padding: 20px;
+  border-radius: 6px;
+  margin-left: 100px;
+}
+
+.login-box h3 {
+  color: #2b5fb8;
+  margin-bottom: 15px;
+}
+
+/* Form rows */
+.form-row {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.form-row label {
+  width: 220px;
+  font-size: 14px;
+  color: #333;
+}
+
+.form-row input {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #ccc;
+  margin-right: 8px;
+}
+
+.form-row button {
+  padding: 6px 10px;
+  border: none;
+  background: #2b5fb8;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.form-row button.secondary {
+  background: #4caf50;
+}
+
+.note {
+  font-size: 12px;
+  color: red;
+  margin-top: 10px;
+}
+
+
+.marquee-container {
+  border: 1px solid #ffecb5;
+  padding: 8px 0;
+}
+
+.alert-icon {
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.alert-text {
+  color: #b71c1c;
+  font-weight: bold;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
